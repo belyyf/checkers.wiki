@@ -81,9 +81,13 @@ WinAPI Минимальный GUI, без использования тяжёл�
 📌 Структура проекта
 
 /src
+
   |-- main.cpp
+ 
   |-- Board.cpp
+ 
   |-- AI.cpp
+
   |-- Graphics.cpp
 
 
